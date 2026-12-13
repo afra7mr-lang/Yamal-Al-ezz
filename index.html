@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اعتزاز - يا مال العز 🇸🇦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green-dark:#006c35;
+  --green:#008a45;
+  --green-light:#0fa968;
+  --gold:#c9a227;
+  --gold-light:#e6c558;
+  --beige:#f5ecd7;
+  --beige-dark:#e8dcc0;
+  --white:#ffffff;
+  --ink:#1a2a1f;
+  --shadow:0 10px 30px rgba(0,60,30,.15);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Tajawal','Cairo',sans-serif;
+  background:var(--beige);
+  color:var(--ink);
+  line-height:1.8;
+  overflow-x:hidden;
+}
+
+/* ===== Top Bar ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--green-dark),var(--green));
+  color:#fff;
+  padding:10px 20px;
+  font-size:14px;
+  text-align:center;
+  font-weight:600;
+}
+
+/* ===== Navbar ===== */
+.navbar{
+  background:#fff;
+  box-shadow:0 2px 15px rgba(0,0,0,.08);
+  position:sticky;
+  top:0;
+  z-index:100;
+  border-bottom:3px solid var(--gold);
+}
+.nav-inner{
+  max-width:1300px;
+  margin:0 auto;
+  padding:12px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  cursor:pointer;
+}
+.logo-icon{
+  width:48px;height:48px;
+  background:linear-gradient(135deg,var(--green-dark),var(--green-light));
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:22px;
+  box-shadow:0 4px 12px rgba(0,108,53,.3);
+  border:2px solid var(--gold);
+}
+.logo-text h1{
+  font-family:'Amiri',serif;
+  font-size:22px;
+  color:var(--green-dark);
+  line-height:1;
+}
+.logo-text p{font-size:11px;color:var(--gold);font-weight:700}
+
+.nav-links{
+  display:flex;
+  gap:5px;
+  list-style:none;
+  flex-wrap:wrap;
+}
+.nav-links a{
+  text-decoration:none;
+  color:var(--ink);
+  padding:8px 14px;
+  border-radius:8px;
+  font-weight:600;
+  font-size:14px;
+  transition:all .3s;
+  cursor:pointer;
+}
+.nav-links a:hover,.nav-links a.active{
+  background:var(--green);
+  color:#fff;
+}
+.menu-toggle{
+  display:none;
+  background:var(--green);
+  color:#fff;
+  border:none;
+  width:40px;height:40px;
+  border-radius:8px;
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* ===== Pages ===== */
+.page{display:none;animation:fadeIn .6s ease}
+.page.active{display:block}
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(15px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;
+  min-height:90vh;
+  background:
+    linear-gradient(135deg,rgba(0,108,53,.88),rgba(0,138,69,.82)),
+    radial-gradient(circle at 20% 30%,rgba(201,162,39,.3),transparent 50%),
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><defs><pattern id="p" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="%23ffffff" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="1200" height="800" fill="url(%23p)"/></svg>');
+  background-size:cover;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:60px 20px;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 80% 70%,rgba(201,162,39,.2),transparent 40%);
+}
+.hero-content{position:relative;z-index:2;max-width:900px}
+.hero-flag{
+  font-size:60px;
+  margin-bottom:15px;
+  animation:float 3s ease-in-out infinite;
+}
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+.hero h1{
+  font-family:'Amiri',serif;
+  font-size:clamp(42px,8vw,90px);
+  line-height:1.1;
+  margin-bottom:20px;
+  text-shadow:0 4px 20px rgba(0,0,0,.3);
+  color:#fff;
+}
+.hero h1 .gold{color:var(--gold-light)}
+.hero .tagline{
+  font-size:clamp(18px,2.5vw,26px);
+  font-weight:600;
+  margin-bottom:15px;
+  color:var(--gold-light);
+}
+.hero .sub{
+  font-size:clamp(15px,1.8vw,19px);
+  margin-bottom:25px;
+  opacity:.95;
+  max-width:700px;
+  margin-right:auto;margin-left:auto;
+}
+.hero .campaign-badge{
+  display:inline-block;
+  background:rgba(255,255,255,.15);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(201,162,39,.5);
+  padding:10px 25px;
+  border-radius:50px;
+  font-weight:700;
+  margin-bottom:30px;
+  color:var(--gold-light);
+}
+.btn{
+  display:inline-block;
+  padding:14px 35px;
+  background:linear-gradient(135deg,var(--gold),var(--gold-light));
+  color:var(--green-dark);
+  text-decoration:none;
+  border-radius:50px;
+  font-weight:800;
+  font-size:17px;
+  border:none;
+  cursor:pointer;
+  box-shadow:0 8px 25px rgba(201,162,39,.4);
+  transition:all .3s;
+  font-family:inherit;
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(201,162,39,.5)}
+.btn-outline{
+  background:transparent;
+  color:#fff;
+  border:2px solid #fff;
+  margin-right:10px;
+}
+.btn-outline:hover{background:#fff;color:var(--green-dark)}
+
+.hero-stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:15px;
+  margin-top:40px;
+  max-width:700px;
+  margin-right:auto;margin-left:auto;
+}
+.stat{
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.2);
+  padding:18px 10px;
+  border-radius:15px;
+}
+.stat .num{font-size:28px;font-weight:900;color:var(--gold-light)}
+.stat .lbl{font-size:13px;opacity:.9}
+
+/* ===== Sections ===== */
+.section{padding:70px 20px;max-width:1300px;margin:0 auto}
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+.section-title h2{
+  font-family:'Amiri',serif;
+  font-size:clamp(28px,4vw,42px);
+  color:var(--green-dark);
+  margin-bottom:10px;
+  position:relative;
+  display:inline-block;
+}
+.section-title h2::after{
+  content:'';
+  position:absolute;
+  bottom:-10px;right:50%;
+  transform:translateX(50%);
+  width:80px;height:4px;
+  background:linear-gradient(90deg,var(--gold),var(--gold-light));
+  border-radius:2px;
+}
+.section-title p{
+  color:#555;
+  font-size:17px;
+  margin-top:20px;
+  max-width:700px;
+  margin-right:auto;margin-left:auto;
+}
+
+/* ===== Content Block ===== */
+.content-block{
+  background:#fff;
+  border-radius:20px;
+  padding:40px;
+  box-shadow:var(--shadow);
+  margin-bottom:30px;
+  border-right:5px solid var(--green);
+}
+.content-block h3{
+  font-family:'Amiri',serif;
+  font-size:26px;
+  color:var(--green-dark);
+  margin-bottom:20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.content-block h3 .icon{
+  width:50px;height:50px;
+  background:linear-gradient(135deg,var(--green),var(--green-light));
+  border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;
+  color:#fff;
+  flex-shrink:0;
+}
+.content-block p{
+  font-size:16px;
+  color:#444;
+  line-height:2.1;
+  margin-bottom:12px;
+}
+.content-block .highlight{
+  background:linear-gradient(135deg,var(--beige),#fff);
+  padding:20px;
+  border-radius:14px;
+  border-right:4px solid var(--gold);
+  margin-top:20px;
+  font-weight:700;
+  color:var(--green-dark);
+  font-family:'Amiri',serif;
+  font-size:18px;
+}
+
+/* ===== Objectives List ===== */
+.objectives-list{
+  list-style:none;
+  display:grid;
+  gap:15px;
+}
+.objectives-list li{
+  background:#fff;
+  padding:18px 25px;
+  border-radius:14px;
+  display:flex;
+  align-items:flex-start;
+  gap:15px;
+  box-shadow:var(--shadow);
+  transition:all .3s;
+  border-right:4px solid var(--gold);
+}
+.objectives-list li:hover{transform:translateX(-5px)}
+.obj-num{
+  flex-shrink:0;
+  width:40px;height:40px;
+  background:linear-gradient(135deg,var(--gold),var(--gold-light));
+  color:#fff;
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;
+  font-size:18px;
+}
+.obj-text{font-size:15px;color:#444;line-height:1.9;padding-top:8px}
+
+/* ===== Values Grid ===== */
+.values-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+.value-card{
+  background:linear-gradient(135deg,#fff,#faf6e8);
+  padding:28px 22px;
+  border-radius:18px;
+  text-align:center;
+  border:2px solid transparent;
+  transition:all .4s;
+  box-shadow:var(--shadow);
+}
+.value-card:hover{
+  border-color:var(--gold);
+  transform:scale(1.03);
+}
+.value-icon{
+  width:65px;height:65px;
+  margin:0 auto 15px;
+  background:linear-gradient(135deg,var(--green),var(--green-light));
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:30px;
+  box-shadow:0 8px 20px rgba(0,108,53,.25);
+}
+.value-card h4{
+  color:var(--green-dark);
+  font-family:'Amiri',serif;
+  font-size:21px;
+  margin-bottom:10px;
+}
+.value-card p{font-size:14.5px;color:#555;line-height:1.9}
+
+/* ===== How Section ===== */
+.how-list{
+  list-style:none;
+  display:grid;
+  gap:15px;
+}
+.how-list li{
+  background:#fff;
+  padding:20px 25px;
+  border-radius:14px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  box-shadow:var(--shadow);
+  transition:all .3s;
+}
+.how-list li:hover{transform:translateX(-5px);background:var(--beige)}
+.how-num{
+  flex-shrink:0;
+  width:45px;height:45px;
+  background:linear-gradient(135deg,var(--green),var(--green-light));
+  color:#fff;
+  border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;
+  font-size:18px;
+}
+
+/* ===== Messages Section ===== */
+.messages-section{
+  background:linear-gradient(135deg,var(--green-dark),var(--green));
+  padding:80px 20px;
+  color:#fff;
+  position:relative;
+  overflow:hidden;
+}
+.messages-section::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="%23ffffff" opacity="0.1"/></svg>');
+  background-size:30px 30px;
+}
+.msg-container{
+  max-width:900px;
+  margin:0 auto;
+  position:relative;
+  z-index:2;
+  text-align:center;
+}
+.msg-container h2{
+  font-family:'Amiri',serif;
+  font-size:clamp(28px,4vw,42px);
+  margin-bottom:40px;
+  color:var(--gold-light);
+}
+.msg-box{
+  background:rgba(255,255,255,.1);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(201,162,39,.4);
+  border-radius:25px;
+  padding:50px 30px;
+  min-height:200px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:'Amiri',serif;
+  font-size:clamp(22px,3.5vw,36px);
+  font-weight:700;
+  line-height:1.6;
+  color:#fff;
+  transition:all .5s;
+  text-shadow:0 2px 10px rgba(0,0,0,.3);
+}
+.msg-nav{
+  margin-top:25px;
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.msg-btn{
+  background:var(--gold);
+  color:var(--green-dark);
+  border:none;
+  padding:12px 28px;
+  border-radius:50px;
+  font-weight:700;
+  cursor:pointer;
+  font-family:inherit;
+  font-size:15px;
+  transition:all .3s;
+}
+.msg-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+.msg-counter{
+  color:var(--gold-light);
+  font-weight:700;
+  padding:12px 20px;
+  background:rgba(0,0,0,.2);
+  border-radius:50px;
+}
+
+/* ===== Quiz Section ===== */
+.quiz-section{
+  background:linear-gradient(135deg,var(--beige),var(--beige-dark));
+  padding:70px 20px;
+}
+.quiz-wrap{
+  max-width:800px;
+  margin:0 auto;
+  background:#fff;
+  border-radius:25px;
+  padding:40px;
+  box-shadow:var(--shadow);
+  position:relative;
+  overflow:hidden;
+}
+.quiz-wrap::before{
+  content:'';
+  position:absolute;
+  top:0;right:0;left:0;
+  height:6px;
+  background:linear-gradient(90deg,var(--green),var(--gold),var(--green));
+}
+.quiz-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.quiz-info{display:flex;gap:15px;flex-wrap:wrap}
+.quiz-badge{
+  background:var(--beige);
+  padding:8px 18px;
+  border-radius:50px;
+  font-weight:700;
+  font-size:14px;
+  color:var(--green-dark);
+}
+.quiz-badge.gold{background:var(--gold);color:#fff}
+
+.progress-wrap{
+  background:var(--beige);
+  height:10px;
+  border-radius:10px;
+  overflow:hidden;
+  margin-bottom:30px;
+}
+.progress-bar{
+  height:100%;
+  background:linear-gradient(90deg,var(--green),var(--gold));
+  width:0%;
+  transition:width .5s ease;
+  border-radius:10px;
+}
+
+.question-box{animation:slideIn .4s ease}
+@keyframes slideIn{
+  from{opacity:0;transform:translateX(20px)}
+  to{opacity:1;transform:translateX(0)}
+}
+.q-type{
+  display:inline-block;
+  background:var(--green);
+  color:#fff;
+  padding:4px 14px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+.q-text{
+  font-family:'Amiri',serif;
+  font-size:21px;
+  color:var(--green-dark);
+  margin-bottom:25px;
+  line-height:1.8;
+  font-weight:700;
+}
+.options{display:grid;gap:12px}
+.option{
+  background:#fff;
+  border:2px solid var(--beige-dark);
+  padding:16px 20px;
+  border-radius:14px;
+  cursor:pointer;
+  font-size:15.5px;
+  font-weight:600;
+  transition:all .3s;
+  text-align:right;
+  font-family:inherit;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.option:hover{
+  border-color:var(--green);
+  background:var(--beige);
+  transform:translateX(-5px);
+}
+.option .letter{
+  width:32px;height:32px;
+  background:var(--beige);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;
+  color:var(--green-dark);
+  flex-shrink:0;
+}
+.option.correct{
+  background:linear-gradient(135deg,#d4f5e0,#a8e6c1);
+  border-color:var(--green);
+  color:var(--green-dark);
+}
+.option.correct .letter{background:var(--green);color:#fff}
+.option.wrong{
+  background:linear-gradient(135deg,#fde0e0,#f5b0b0);
+  border-color:#d33;
+  color:#a00;
+}
+.option.wrong .letter{background:#d33;color:#fff}
+.option.disabled{pointer-events:none;opacity:.85}
+
+.feedback{
+  margin-top:20px;
+  padding:18px;
+  border-radius:14px;
+  font-weight:600;
+  display:none;
+  animation:fadeIn .4s;
+}
+.feedback.show{display:block}
+.feedback.correct{background:#d4f5e0;color:var(--green-dark);border:2px solid var(--green)}
+.feedback.wrong{background:#fde0e0;color:#a00;border:2px solid #d33}
+.feedback .title{font-size:17px;margin-bottom:5px;font-weight:900}
+.feedback .explain{font-size:14px;line-height:1.8;font-weight:500}
+
+.next-btn{
+  margin-top:20px;
+  background:var(--green);
+  color:#fff;
+  border:none;
+  padding:12px 30px;
+  border-radius:50px;
+  font-weight:700;
+  cursor:pointer;
+  font-family:inherit;
+  font-size:15px;
+  display:none;
+  transition:all .3s;
+}
+.next-btn.show{display:inline-block}
+.next-btn:hover{background:var(--green-dark)}
+
+/* Result */
+.result-box{
+  text-align:center;
+  padding:30px 10px;
+  animation:fadeIn .6s;
+}
+.result-icon{
+  font-size:80px;
+  margin-bottom:15px;
+  animation:float 2s ease-in-out infinite;
+}
+.result-box h2{
+  font-family:'Amiri',serif;
+  font-size:34px;
+  color:var(--green-dark);
+  margin-bottom:15px;
+}
+.result-score{
+  font-size:50px;
+  font-weight:900;
+  color:var(--gold);
+  margin:15px 0;
+}
+.result-msg{
+  font-size:17px;
+  color:#555;
+  margin-bottom:25px;
+  line-height:1.9;
+}
+.result-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+/* ===== Closing ===== */
+.closing{
+  background:linear-gradient(135deg,var(--green-dark),var(--green));
+  color:#fff;
+  padding:80px 20px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.closing::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 50% 50%,rgba(201,162,39,.15),transparent 60%);
+}
+.closing-inner{
+  max-width:800px;
+  margin:0 auto;
+  position:relative;
+  z-index:2;
+}
+.closing .poem{
+  font-family:'Amiri',serif;
+  font-size:clamp(20px,2.8vw,28px);
+  line-height:2.2;
+  margin:30px 0;
+  padding:30px 20px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(201,162,39,.4);
+  border-radius:20px;
+  backdrop-filter:blur(10px);
+}
+.closing .poem .line{display:block;margin:8px 0}
+.closing .final-msg{
+  font-family:'Amiri',serif;
+  font-size:clamp(18px,2.3vw,24px);
+  margin:25px 0;
+  color:var(--gold-light);
+  font-weight:700;
+  line-height:1.8;
+}
+.closing .flag-big{
+  font-size:70px;
+  margin:20px 0;
+  animation:float 3s ease-in-out infinite;
+}
+
+/* ===== Footer ===== */
+footer{
+  background:#0a1f14;
+  color:#fff;
+  padding:30px 20px;
+  text-align:center;
+  font-size:14px;
+}
+footer .heart{color:var(--gold)}
+
+/* ===== Responsive ===== */
+@media(max-width:900px){
+  .menu-toggle{display:block}
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:100%;right:0;left:0;
+    background:#fff;
+    flex-direction:column;
+    padding:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 15px;border-bottom:1px solid var(--beige)}
+  .content-block{padding:25px}
+}
+@media(max-width:500px){
+  .quiz-wrap{padding:25px 18px}
+  .q-text{font-size:18px}
+  .option{padding:14px;font-size:14px}
+  .hero{min-height:80vh;padding:40px 15px}
+}
+
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--beige)}
+::-webkit-scrollbar-thumb{background:var(--green);border-radius:10px}
+::-webkit-scrollbar-thumb:hover{background:var(--green-dark)}
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  🇸🇦 حملة «اعتزاز - يا مال العز» — فخرٌ واعتزازٌ بوطننا وحماة دارنا
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="logo" onclick="showPage('home')">
+      <div class="logo-icon">🇸🇦</div>
+      <div class="logo-text">
+        <h1>اعتزاز</h1>
+        <p>يا مال العز</p>
+      </div>
+    </div>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a onclick="showPage('home')" class="active" data-page="home">الرئيسية</a></li>
+      <li><a onclick="showPage('story')" data-page="story">قصة عطاء</a></li>
+      <li><a onclick="showPage('objectives')" data-page="objectives">أهداف الحملة</a></li>
+      <li><a onclick="showPage('pride')" data-page="pride">ما هو الاعتزاز</a></li>
+      <li><a onclick="showPage('heroes')" data-page="heroes">حماة الوطن</a></li>
+      <li><a onclick="showPage('families')" data-page="families">شركاء العطاء</a></li>
+      <li><a onclick="showPage('values')" data-page="values">قيم نعتز بها</a></li>
+      <li><a onclick="showPage('express')" data-page="express">كيف نعبر</a></li>
+      <li><a onclick="showPage('quiz')" data-page="quiz">🎯 الأسئلة</a></li>
+      <li><a onclick="showPage('closing')" data-page="closing">الخاتمة</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ========== HOME ========== -->
+<div class="page active" id="home">
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-flag">🇸🇦</div>
+      <h1>اعتزاز — <span class="gold">يا مال العز</span></h1>
+      <p class="tagline">حملةٌ للاعتزاز والفخر بمنسوبي وزارة الدفاع وأسرهم</p>
+      <p class="sub">وطنٌ نفخر به، ومنسوبون نعتز بعطائهم، وأسرٌ نقدر صبرها ودعمها.. حملة تعبيرًا عن الشكر والتقدير لحماة الوطن وشركائهم في العطاء.</p>
+      <div class="campaign-badge">🛡️ حملة «اعتزاز - يا مال العز»</div>
+      <div>
+        <button class="btn" onclick="showPage('quiz')">🎯 ابدئي رحلة الاعتزاز</button>
+        <button class="btn btn-outline" onclick="showPage('story')">📖 تعرّفي على الحملة</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="num">٨</div><div class="lbl">أقسام تفاعلية</div></div>
+        <div class="stat"><div class="num">٢٠</div><div class="lbl">سؤال وطني</div></div>
+        <div class="stat"><div class="num">🛡️</div><div class="lbl">حماة الوطن</div></div>
+        <div class="stat"><div class="num">⭐</div><div class="lbl">تجربة مميزة</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">
+      <h2>عن الحملة</h2>
+      <p>حملة «اعتزاز - يا مال العز» مبادرة وطنية تهدف إلى تعزيز مشاعر الفخر والاعتزاز بمنسوبي وزارة الدفاع وأسرهم، وتقدير ما يقدمونه من عطاء وتضحية في خدمة الوطن.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">🎯</div>
+        <h4>الهدف</h4>
+        <p>تعزيز مشاعر الفخر والاعتزاز بمنسوبي وزارة الدفاع وأسرهم، وتقدير جهودهم في خدمة الوطن.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🛡️</div>
+        <h4>التقدير</h4>
+        <p>إبراز جهود منسوبي وزارة الدفاع، وتقدير ما يقدمونه من تضحيات في حماية الوطن وأمنه.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">👨‍👩‍👧</div>
+        <h4>الأسر</h4>
+        <p>تسليط الضوء على دور أسر المنسوبين بوصفهم شركاء في العطاء والدعم والصبر.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">💎</div>
+        <h4>القيم</h4>
+        <p>ترسيخ قيم الولاء والانتماء والوفاء والتضحية والمسؤولية في نفوس الجميع.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== STORY ========== -->
+<div class="page" id="story">
+  <section class="section">
+    <div class="section-title">
+      <h2>الوطن قصة عطاء وانتماء 🇸🇦</h2>
+      <p>حكاية انتماء، ومسيرة عطاء، ووفاء يتوارثه الأبناء عن الآباء</p>
+    </div>
+    <div class="content-block">
+      <h3><span class="icon">📖</span>حكاية وطن</h3>
+      <p>الوطن ليس أرضًا نعيش عليها فحسب، بل حكاية انتماء، ومسيرة عطاء، ووفاء يتوارثه الأبناء عن الآباء.</p>
+      <p>في كل زاوية من وطننا قصة إخلاص، وفي كل إنجاز سواعد تعمل، وفي كل يوم رجال ونساء يحملون مسؤولية الحفاظ على أمنه واستقراره.</p>
+      <p>نفخر بوطنٍ شامخ، ونعتز بأبنائه الذين جعلوا من العطاء رسالة، ومن الوفاء عهدًا، ومن التضحية عنوانًا للانتماء.</p>
+      <div class="highlight">وطنٌ نعزه، وأبطالٌ نفخر بهم، وأسرٌ نعتز بعطائها.</div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== OBJECTIVES ========== -->
+<div class="page" id="objectives">
+  <section class="section">
+    <div class="section-title">
+      <h2>أهداف حملة «اعتزاز» 🎯</h2>
+      <p>أهدافٌ سامية نعمل على تحقيقها لنعبّر عن اعتزازنا وفخرنا</p>
+    </div>
+    <ul class="objectives-list">
+      <li><div class="obj-num">١</div><div class="obj-text">تعزيز مشاعر الفخر والاعتزاز بمنسوبي وزارة الدفاع وأسرهم.</div></li>
+      <li><div class="obj-num">٢</div><div class="obj-text">إبراز جهود منسوبي وزارة الدفاع وتقدير ما يقدمونه في خدمة الوطن.</div></li>
+      <li><div class="obj-num">٣</div><div class="obj-text">تسليط الضوء على دور أسر المنسوبين بوصفهم شركاء في العطاء والدعم.</div></li>
+      <li><div class="obj-num">٤</div><div class="obj-text">ترسيخ قيم الولاء والانتماء والوفاء والتضحية والمسؤولية.</div></li>
+      <li><div class="obj-num">٥</div><div class="obj-text">تعزيز التلاحم والترابط بين منسوبي وزارة الدفاع وأسرهم والمجتمع.</div></li>
+      <li><div class="obj-num">٦</div><div class="obj-text">نشر ثقافة الشكر والتقدير والاعتراف بالجهود والتضحيات.</div></li>
+      <li><div class="obj-num">٧</div><div class="obj-text">غرس مشاعر الفخر بالوطن والاعتزاز بمن يسهمون في حمايته وخدمته.</div></li>
+    </ul>
+  </section>
+</div>
+
+<!-- ========== PRIDE ========== -->
+<div class="page" id="pride">
+  <section class="section">
+    <div class="section-title">
+      <h2>ما هو الاعتزاز؟ 💎</h2>
+      <p>شعورٌ صادق بالفخر والتقدير والانتماء</p>
+    </div>
+    <div class="content-block">
+      <h3><span class="icon">✨</span>معنى الاعتزاز</h3>
+      <p>الاعتزاز هو شعور صادق بالفخر والتقدير والانتماء، يظهر في أقوالنا وأفعالنا ومواقفنا.</p>
+      <p>هو أن نفخر بمن يقدمون العطاء، ونقدر من يتحملون المسؤولية، ونحفظ الجميل لمن يجعلون خدمة الوطن رسالة وواجبًا.</p>
+      <div class="highlight">الاعتزاز ليس كلمات تُقال، بل وفاء يُترجم إلى مواقف، وتقدير يظهر في الأفعال.</div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== HEROES ========== -->
+<div class="page" id="heroes">
+  <section class="section">
+    <div class="section-title">
+      <h2>حماة الوطن «مصدر فخرنا» 🛡️</h2>
+      <p>رجالٌ يحملون شرف المسؤولية، ويؤدون واجبهم بإخلاص وتفانٍ</p>
+    </div>
+    <div class="content-block">
+      <h3><span class="icon">🎖️</span>عزٌّ نفخر به</h3>
+      <p>هم رجال يحملون شرف المسؤولية، ويؤدون واجبهم بإخلاص وتفانٍ، ويجعلون من خدمة الوطن رسالة سامية.</p>
+      <p>هم عنوان القوة والانضباط، ورمز الولاء والانتماء، ومصدر فخر واعتزاز لكل مواطن.</p>
+      <p>نفخر بعطائهم، ونقدر جهودهم، ونعتز بكل من يسهم في حماية وطننا وصون أمنه واستقراره.</p>
+      <div class="highlight">حماة الوطن.. عزٌّ نفخر به، وعطاءٌ لا يُنسى.</div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== FAMILIES ========== -->
+<div class="page" id="families">
+  <section class="section">
+    <div class="section-title">
+      <h2>أسرهم «شركاء العطاء» 👨‍👩‍👧‍👦</h2>
+      <p>خلف كل منسوب أسرةٌ تحمل معه مسؤولية العطاء</p>
+    </div>
+    <div class="content-block">
+      <h3><span class="icon">❤️</span>شركاء في الفخر والعطاء</h3>
+      <p>خلف كل منسوب أسرة تحمل معه مسؤولية العطاء، وتشاركه مشوار الالتزام، وتمنحه الدعم والقوة.</p>
+      <p>هم السند في أوقات الغياب، والطمأنينة في أوقات الانتظار، والدعم الذي يجعل العطاء مستمرًا.</p>
+      <p>يستحقون التقدير؛ لصبرهم ووفائهم ومساندتهم، فهم جزء أصيل من قصة العطاء والانتماء.</p>
+      <div class="highlight">أسرهم شركاء في الفخر، وشركاء في العطاء، وشركاء في العز.</div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== VALUES ========== -->
+<div class="page" id="values">
+  <section class="section">
+    <div class="section-title">
+      <h2>قيم نعتز بها 💎</h2>
+      <p>قيمٌ نبيلة نعتز بها.. ونحملها في قلوبنا وعقولنا</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-icon">🤝</div>
+        <h4>الوفاء</h4>
+        <p>عهدٌ لا يُنسى في السراء والضراء.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🔥</div>
+        <h4>التضحية</h4>
+        <p>عطاءٌ يتجاوز الذات من أجل الوطن.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">❤️</div>
+        <h4>الولاء</h4>
+        <p>انتماءٌ صادق ووفاءٌ لا يتغير.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">⚖️</div>
+        <h4>المسؤولية</h4>
+        <p>أمانةٌ نحملها، وواجبٌ نؤديه بإخلاص.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🌿</div>
+        <h4>الانتماء</h4>
+        <p>جذورٌ راسخة وفخرٌ بالوطن والهوية.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">⭐</div>
+        <h4>الإخلاص</h4>
+        <p>أن نؤدي واجبنا بإتقان دون انتظار مقابل.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🕊️</div>
+        <h4>الصبر</h4>
+        <p>قوةٌ في مواجهة التحديات وثباتٌ على المواقف.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🤲</div>
+        <h4>التكاتف</h4>
+        <p>يدٌ واحدة تصنع القوة، وقلوبٌ تتشارك العطاء.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🏆</div>
+        <h4>الاعتزاز</h4>
+        <p>فخرٌ بمن يخدمون الوطن ويصنعون مجده.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🌹</div>
+        <h4>الشكر والتقدير</h4>
+        <p>كلمات وفاء تحفظ الجميل وتُكرم أصحاب العطاء.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== EXPRESS ========== -->
+<div class="page" id="express">
+  <section class="section">
+    <div class="section-title">
+      <h2>كيف نعبر عن اعتزازنا؟ 💬</h2>
+      <p>مواقف صادقة وأفعال تعكس تقديرنا</p>
+    </div>
+    <div class="content-block">
+      <h3><span class="icon">📢</span>طرق التعبير عن الاعتزاز</h3>
+      <p>نعبر عن اعتزازنا من خلال مواقف صادقة وأفعال تعكس تقديرنا، ومنها:</p>
+    </div>
+    <ul class="how-list">
+      <li><div class="how-num">١</div><div>نشر رسائل الشكر والتقدير لمنسوبي وزارة الدفاع وأسرهم.</div></li>
+      <li><div class="how-num">٢</div><div>الاحتفاء بجهودهم وإنجازاتهم وإبراز قصص عطائهم.</div></li>
+      <li><div class="how-num">٣</div><div>غرس قيم الولاء والانتماء والتضحية في نفوس الأبناء.</div></li>
+      <li><div class="how-num">٤</div><div>المشاركة في المبادرات والفعاليات الوطنية.</div></li>
+      <li><div class="how-num">٥</div><div>تقدير دور الأسرة ومساندتها والاعتراف بعطائها.</div></li>
+      <li><div class="how-num">٦</div><div>استخدام الكلمات الإيجابية التي تعكس الفخر والوفاء.</div></li>
+      <li><div class="how-num">٧</div><div>المحافظة على مكتسبات الوطن والقيام بالمسؤوليات تجاهه.</div></li>
+    </ul>
+    <div class="content-block" style="margin-top:30px">
+      <div class="highlight">لأن الاعتزاز موقف، والتقدير وفاء، والفخر حقٌ لمن يستحقه.</div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== MESSAGES ========== -->
+<div class="page" id="messages">
+  <section class="messages-section">
+    <div class="msg-container">
+      <h2>✨ رسائل فخر واعتزاز ✨</h2>
+      <div class="msg-box" id="msgBox">يا مال العز يا دارنا</div>
+      <div class="msg-nav">
+        <button class="msg-btn" onclick="prevMsg()">⟵ السابقة</button>
+        <div class="msg-counter" id="msgCounter">١ / ١٠</div>
+        <button class="msg-btn" onclick="nextMsg()">التالية ⟶</button>
+        <button class="msg-btn" onclick="toggleAutoMsg()" id="autoBtn">▶ تشغيل تلقائي</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== QUIZ ========== -->
+<div class="page" id="quiz">
+  <section class="quiz-section">
+    <div class="section-title">
+      <h2>🎯 الأسئلة التفاعلية</h2>
+      <p>راجعي معلوماتك عن حملة «اعتزاز» وقيم الاعتزاز بالوطن</p>
+    </div>
+    <div class="quiz-wrap">
+      <div id="quizContent">
+        <div class="quiz-header">
+          <div class="quiz-info">
+            <div class="quiz-badge" id="qNum">السؤال ١ من ٢٠</div>
+            <div class="quiz-badge gold" id="qScore">النقاط: ٠</div>
+          </div>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div class="question-box" id="questionBox"></div>
+        <div class="feedback" id="feedback"></div>
+        <button class="next-btn" id="nextBtn" onclick="nextQuestion()">السؤال التالي ⟵</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== CLOSING ========== -->
+<div class="page" id="closing">
+  <section class="closing">
+    <div class="closing-inner">
+      <div class="flag-big">🇸🇦</div>
+      <div class="poem">
+        <span class="line">يا مال العز يا حماة الدار</span>
+        <span class="line">يا فخرنا في كل وقت ومكان</span>
+        <span class="line">منكم تعلمنا الوفاء والإصرار</span>
+        <span class="line">وبأهلكم يكتمل معنى العطاء</span>
+      </div>
+      <div class="final-msg">
+        اعتزاز.. لأنكم عز الوطن،<br>
+        ولأن أسرَكم شركاء الفخر والعطاء.
+      </div>
+      <div style="margin-top:30px">
+        <button class="btn" onclick="showPage('home')">🏠 العودة للرئيسية</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>🇸🇦 حملة «اعتزاز - يا مال العز»</p>
+  <p style="margin-top:5px;opacity:.7">صُمّم بكل <span class="heart">❤</span> حبًا واعتزازًا بالوطن وحماة داره</p>
+</footer>
+
+<script>
+/* ============ Navigation ============ */
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const target = document.getElementById(id);
+  if(target) target.classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    a.classList.toggle('active', a.dataset.page===id);
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+  document.getElementById('navLinks').classList.remove('open');
+  if(id==='quiz' && !quizStarted) startQuiz();
+}
+function toggleMenu(){
+  document.getElementById('navLinks').classList.toggle('open');
+}
+
+/* ============ Messages ============ */
+const messages = [
+  "يا مال العز يا دارنا",
+  "نفخر بوطنٍ يحمي أبناءه",
+  "لجنودنا وحماة وطننا كل التقدير والامتنان",
+  "عز الوطن من عز أبنائه",
+  "دام عزك يا وطن",
+  "حماة الوطن.. عزٌّ نفخر به",
+  "أسرهم شركاء في الفخر والعطاء",
+  "بالسواعد تُبنى الأوطان",
+  "الاعتزاز موقف، والتقدير وفاء",
+  "بحب الوطن نجدد الانتماء كل يوم"
+];
+let msgIdx = 0;
+let autoMsg = null;
+function toArabicNum(n){return String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d])}
+function renderMsg(){
+  const box = document.getElementById('msgBox');
+  box.style.opacity = 0;
+  setTimeout(()=>{
+    box.textContent = messages[msgIdx];
+    box.style.opacity = 1;
+  },250);
+  document.getElementById('msgCounter').textContent = `${toArabicNum(msgIdx+1)} / ${toArabicNum(messages.length)}`;
+}
+function nextMsg(){msgIdx=(msgIdx+1)%messages.length;renderMsg()}
+function prevMsg(){msgIdx=(msgIdx-1+messages.length)%messages.length;renderMsg()}
+function toggleAutoMsg(){
+  const btn = document.getElementById('autoBtn');
+  if(autoMsg){clearInterval(autoMsg);autoMsg=null;btn.textContent='▶ تشغيل تلقائي'}
+  else{autoMsg=setInterval(nextMsg,3500);btn.textContent='⏸ إيقاف'}
+}
+
+/* ============ Quiz - 20 Questions ============ */
+const questions = [
+  {q:'ماذا تعني حملة «اعتزاز – يامال العز»؟',opts:['الاعتزاز بمنسوبي وزارة الدفاع وأسرهم وتقدير عطائهم','الاهتمام بالفعاليات الترفيهية فقط','تنظيم المسابقات والمناسبات'],ans:0,exp:'الحملة تهدف إلى الاعتزاز بمنسوبي وزارة الدفاع وأسرهم وتقدير عطائهم في خدمة الوطن.'},
+  {q:'ما المقصود بالاعتزاز؟',opts:['الاهتمام بالمظاهر فقط','الشعور بالفخر والتقدير والانتماء','التنافس على المصالح الشخصية'],ans:1,exp:'الاعتزاز هو شعور صادق بالفخر والتقدير والانتماء، يظهر في أقوالنا وأفعالنا ومواقفنا.'},
+  {q:'ما الذي يجعل الوطن قصة عطاء وانتماء؟',opts:['التعاون والعمل المشترك وخدمة الوطن','الاهتمام بالمصالح الفردية','الابتعاد عن المسؤولية'],ans:0,exp:'التعاون والعمل المشترك وخدمة الوطن هو ما يجعل منه قصة عطاء وانتماء.'},
+  {q:'من هم حماة الوطن؟',opts:['كل من يعمل في المجال التجاري','المشاركون في الفعاليات الاجتماعية','من يسهمون في حماية الوطن وصون أمنه'],ans:2,exp:'حماة الوطن هم من يسهمون في حماية الوطن وصون أمنه واستقراره.'},
+  {q:'لماذا نعتز بمنسوبي وزارة الدفاع؟',opts:['لأنهم يؤدون مسؤولياتهم في خدمة الوطن وحمايته','لأنهم يشاركون في المناسبات فقط','لأنهم يعملون لتحقيق مصالح شخصية'],ans:0,exp:'نعتز بهم لأنهم يؤدون مسؤولياتهم في خدمة الوطن وحمايته بإخلاص وتفانٍ.'},
+  {q:'لماذا توصف أسر منسوبي وزارة الدفاع بأنها شريك في العطاء؟',opts:['لأنها بعيدة عن مسؤوليات المنسوب','لأنها تقدم الدعم والمساندة وتشارك في تحمل مسؤوليات الغياب','لأن دورها يقتصر على المناسبات'],ans:1,exp:'لأنها تقدم الدعم والمساندة وتشارك في تحمل مسؤوليات الغياب، فهي جزء أصيل من قصة العطاء.'},
+  {q:'ما القيمة التي تعني الوفاء بالعهد وعدم نسيان الجميل؟',opts:['التنافس','الإهمال','الوفاء'],ans:2,exp:'الوفاء هو عهدٌ لا يُنسى في السراء والضراء.'},
+  {q:'ماذا تعني التضحية من أجل الوطن؟',opts:['بذل الجهد والعطاء في سبيل خدمته وحمايته','الاهتمام بالمصلحة الشخصية فقط','الابتعاد عن الواجبات'],ans:0,exp:'التضحية تعني بذل الجهد والعطاء في سبيل خدمة الوطن وحمايته.'},
+  {q:'أي العبارات التالية تعبر عن الولاء الوطني؟',opts:['تجاهل مسؤوليات الوطن','الإخلاص للوطن والاعتزاز بالانتماء إليه','الاهتمام بالمصالح الشخصية فقط'],ans:1,exp:'الولاء الوطني يعني الإخلاص للوطن والاعتزاز بالانتماء إليه.'},
+  {q:'ما معنى المسؤولية؟',opts:['ترك الواجبات للآخرين','تجنب الالتزامات','أداء الأمانة والواجب بإخلاص'],ans:2,exp:'المسؤولية هي أمانة نحملها، وواجب نؤديه بإخلاص.'},
+  {q:'كيف نعبر عن تقديرنا لأسر منسوبي وزارة الدفاع؟',opts:['بشكرهم وتقدير صبرهم ودعمهم','بتجاهل دورهم','بعدم الاهتمام بمساندتهم'],ans:0,exp:'نعبر عن تقديرنا بشكرهم وتقدير صبرهم ودعمهم ومساندتهم.'},
+  {q:'ما الذي يعزز روح التكاتف؟',opts:['العمل الفردي ورفض التعاون','التعاون والتعاضد ومساندة الآخرين','تجاهل احتياجات المجتمع'],ans:1,exp:'التعاون والتعاضد ومساندة الآخرين هو ما يعزز روح التكاتف.'},
+  {q:'ما أفضل طريقة لغرس الاعتزاز بالوطن لدى الأبناء؟',opts:['تجاهل المناسبات الوطنية','عدم الحديث عن الإنجازات','تعريفهم بقيم الانتماء والوفاء والتضحية'],ans:2,exp:'أفضل طريقة هي تعريفهم بقيم الانتماء والوفاء والتضحية.'},
+  {q:'ماذا يمثل الصبر لدى أسر منسوبي وزارة الدفاع؟',opts:['قوةً وثباتًا ومساندةً في مختلف الظروف','عدم الاهتمام بالمسؤوليات','الابتعاد عن المشاركة'],ans:0,exp:'الصبر يمثل قوةً وثباتًا ومساندةً في مختلف الظروف.'},
+  {q:'ما العبارة التي تعبر عن الإخلاص؟',opts:['أداء العمل دون اهتمام بجودته','إتقان العمل وأداء الواجب بأمانة','تأجيل المسؤوليات باستمرار'],ans:1,exp:'الإخلاص هو إتقان العمل وأداء الواجب بأمانة دون انتظار مقابل.'},
+  {q:'ما الهدف من نشر رسائل الشكر والتقدير؟',opts:['زيادة المنافسة الشخصية','الاهتمام بالمظاهر','الاعتراف بالعطاء وتعزيز ثقافة التقدير'],ans:2,exp:'الهدف هو الاعتراف بالعطاء وتعزيز ثقافة التقدير والاعتراف بالجهود والتضحيات.'},
+  {q:'أي عبارة تصف أسر منسوبي وزارة الدفاع؟',opts:['شركاء في الصبر والدعم والعطاء','بعيدون عن مسيرة العطاء','لا دور لهم في مساندة المنسوب'],ans:0,exp:'أسرهم شركاء في الصبر والدعم والعطاء، وهم جزء أصيل من قصة الانتماء.'},
+  {q:'ما الذي يعكس الانتماء الحقيقي للوطن؟',opts:['الاكتفاء بالكلمات دون أفعال','المحافظة على مكتسبات الوطن وخدمته بإخلاص','تجاهل المسؤوليات المجتمعية'],ans:1,exp:'الانتماء الحقيقي ينعكس في المحافظة على مكتسبات الوطن وخدمته بإخلاص.'},
+  {q:'أي العبارات التالية أنسب للتعبير عن الفخر بمنسوبي وزارة الدفاع؟',opts:['جهودكم لا تستحق التقدير','عملكم لا يعنينا','نفخر بعطائكم ونعتز بتضحياتكم، فأنتم عز الوطن'],ans:2,exp:'العبارة الأنسب هي: نفخر بعطائكم ونعتز بتضحياتكم، فأنتم عز الوطن.'},
+  {q:'ما الرسالة الأساسية لحملة «يامال العز»؟',opts:['وطن نفخر به، ومنسوبون نعتز بعطائهم، وأسر نقدر صبرها ودعمها','الاعتزاز بالمظاهر فقط','التقدير مسؤولية المناسبات فقط'],ans:0,exp:'الرسالة الأساسية: وطن نفخر به، ومنسوبون نعتز بعطائهم، وأسر نقدر صبرها ودعمها.'}
+];
+
+let quizStarted=false;
+let currentQ=0;
+let score=0;
+let shuffled=[];
+let answered=false;
+
+function startQuiz(){
+  quizStarted=true;
+  currentQ=0;
+  score=0;
+  shuffled=[...questions].sort(()=>Math.random()-0.5);
+  document.getElementById('quizContent').innerHTML = `
+    <div class="quiz-header">
+      <div class="quiz-info">
+        <div class="quiz-badge" id="qNum">السؤال ١ من ${toArabicNum(shuffled.length)}</div>
+        <div class="quiz-badge gold" id="qScore">النقاط: ٠</div>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <div class="question-box" id="questionBox"></div>
+    <div class="feedback" id="feedback"></div>
+    <button class="next-btn" id="nextBtn" onclick="nextQuestion()">السؤال التالي ⟵</button>
+  `;
+  renderQuestion();
+}
+
+function renderQuestion(){
+  const q = shuffled[currentQ];
+  const box = document.getElementById('questionBox');
+  const letters = ['أ','ب','ج','د'];
+  const optsHTML = q.opts.map((o,i)=>`
+    <button class="option" onclick="selectAnswer(${i})">
+      <span class="letter">${letters[i]}</span>
+      <span>${o}</span>
+    </button>
+  `).join('');
+  box.innerHTML = `
+    <div class="q-type">اختيار من متعدد</div>
+    <div class="q-text">${q.q}</div>
+    <div class="options">${optsHTML}</div>
+  `;
+  document.getElementById('qNum').textContent = `السؤال ${toArabicNum(currentQ+1)} من ${toArabicNum(shuffled.length)}`;
+  document.getElementById('qScore').textContent = `النقاط: ${toArabicNum(score)}`;
+  document.getElementById('progressBar').style.width = `${(currentQ/shuffled.length)*100}%`;
+  document.getElementById('feedback').className='feedback';
+  document.getElementById('feedback').innerHTML='';
+  document.getElementById('nextBtn').classList.remove('show');
+  answered=false;
+}
+
+function selectAnswer(val){
+  if(answered) return;
+  answered=true;
+  const q = shuffled[currentQ];
+  const correct = (val===q.ans);
+  const options = document.querySelectorAll('.option');
+  options.forEach((opt,i)=>{
+    opt.classList.add('disabled');
+    if(i===q.ans) opt.classList.add('correct');
+    else if(i===val && !correct) opt.classList.add('wrong');
+  });
+  const fb = document.getElementById('feedback');
+  if(correct){
+    score++;
+    fb.className='feedback correct show';
+    fb.innerHTML=`<div class="title">✅ إجابة صحيحة! أحسنتِ</div><div class="explain">${q.exp}</div>`;
+  } else {
+    fb.className='feedback wrong show';
+    fb.innerHTML=`<div class="title">❌ إجابة غير صحيحة</div><div class="explain">${q.exp}</div>`;
+  }
+  document.getElementById('qScore').textContent = `النقاط: ${toArabicNum(score)}`;
+  document.getElementById('nextBtn').classList.add('show');
+  document.getElementById('nextBtn').textContent = currentQ===shuffled.length-1 ? '🏆 عرض النتيجة' : 'السؤال التالي ⟵';
+}
+
+function nextQuestion(){
+  currentQ++;
+  if(currentQ>=shuffled.length){showResult();return}
+  renderQuestion();
+}
+
+function showResult(){
+  document.getElementById('progressBar').style.width='100%';
+  const total = shuffled.length;
+  const pct = Math.round((score/total)*100);
+  let icon='🏆', msg='', title='';
+  if(pct>=90){icon='🏆';title='ممتازة!';msg='أنتِ نجمة وطنية بحق.. معلوماتك عن حملة «اعتزاز» رائعة ومميزة!'}
+  else if(pct>=70){icon='🌟';title='جيد جدًا!';msg='أحسنتِ.. لديكِ معرفة وطنية جيدة، واصلي التعلم والفخر!'}
+  else if(pct>=50){icon='💪';title='جيد!';msg='بداية طيبة.. يمكنكِ تعزيز معلوماتك بالمزيد من القراءة عن الحملة وقيمها.'}
+  else{icon='📚';title='حاولي مرة أخرى';msg='لا بأس.. المعرفة تأتي بالقراءة والاطلاع.. حاولي مجددًا!'}
+  document.getElementById('quizContent').innerHTML = `
+    <div class="result-box">
+      <div class="result-icon">${icon}</div>
+      <h2>${title}</h2>
+      <div class="result-score">${toArabicNum(score)} / ${toArabicNum(total)}</div>
+      <div style="font-size:20px;color:var(--green);font-weight:700;margin-bottom:15px">النسبة: ${toArabicNum(pct)}٪</div>
+      <p class="result-msg">${msg}</p>
+      <div class="result-btns">
+        <button class="btn" onclick="startQuiz()">🔄 إعادة الأسئلة</button>
+        <button class="btn btn-outline" style="background:var(--green);color:#fff;border-color:var(--green)" onclick="showPage('closing')">🏁 الخاتمة</button>
+      </div>
+    </div>
+  `;
+}
+</script>
+</body>
+</html>
